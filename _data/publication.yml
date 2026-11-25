@@ -1,6 +1,8 @@
  papers:
     - year: 2026
       list:
+       - title: "Ryu, H., Lee, S., Lee, G., Park, E., & Yim, D. (2026). Agreement Between Generative AI and Speech-Language Pathologists in Classifying Grammar Errors and Interpreting Intentions in Children’s Ungrammatical Utterances. Journal of Speech-Language & Hearing Disorders, 35(4), 37–47."
+         pdf: "Agreement_Between_GenerativeAI_2026.pdf"
        - title: "Han, W. J., Cho, Y., Lee, S. H., Lee, H. S, & Yim, D. (in press). The Relationship Between the Korean Brief Parent Report(KBPR) and Vocabulary Abilities: Exploring the Moderating Effect of Age. Journal of Speech-Language & Hearing Disorders."
        - title: "Kim, S., & Yim, D. (2026). Classification Accuracy of Text Comprehension Tasks for Identifying Children With Vocabulary Delay. Journal of Speech-Language & Hearing Disorders, 35(3), 1–16."
          pdf: "2026_Classification Accuracy of Text Comprehension Tasks.pdf"
